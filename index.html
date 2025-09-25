@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Like Button Example</title>
+</head>
+<body>
+    <style>
+        #color{
+            color:brown;
+        }
+        #likeBtn{
+            background-color: #dc143c;
+            color: rgb(77, 255, 0);
+        }
+    </style>
+  <h2 id="color">Simple Like Button Example</h2>
+
+  <!-- Button -->
+  <button id="likeBtn"> Like (0)</button>
+  <script>
+         let count = 0;
+         let btn = document.getElementById("likeBtn");
+         btn.addEventListener("click", function() {
+         count++; 
+         btn.innerText = " Like (" + count + ")";
+    });
+   </script>
+   </body>
+   </html>
